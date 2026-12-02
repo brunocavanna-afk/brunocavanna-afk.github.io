@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "it.hwasong.trasferte",
+    "sha256_cert_fingerprints": ["B7:E0:B2:B9:1D:25:DA:EC:E0:A2:E6:1B:59:EB:82:3E:05:18:15:F0:8D:E6:70:DD:E1:4A:F1:68:EB:4A:25:31"]
+  }
+}]
